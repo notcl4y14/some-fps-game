@@ -1,2 +1,5 @@
 CMakeFiles
 _deps
+*.cmake
+CMakeCache.txt
+Makefile
