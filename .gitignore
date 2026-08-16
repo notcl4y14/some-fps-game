@@ -3,3 +3,5 @@ _deps
 *.cmake
 CMakeCache.txt
 Makefile
+my_raylib_game
+*.exe
